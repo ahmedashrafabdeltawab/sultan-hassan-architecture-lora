@@ -1,0 +1,14 @@
+python: 3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]
+pytorch: 2.11.0+cu128
+cuda_available: True
+gpu: Tesla T4
+vram_gb: 14.56
+system_ram_gb: 12.67
+base_model: runwayml/stable-diffusion-v1-5
+training_resolution: 512
+steps: 800
+lora_rank: 16
+learning_rate: 0.0001
+dtype: fp16
+fallback_reason: Flux and SDXL were killed with exit code -9 during model loading/reconstruction on this T4 runtime.
+ai_toolkit_commit: 460c29ba9c6a7885da1ec2416925c2a40e4132b8

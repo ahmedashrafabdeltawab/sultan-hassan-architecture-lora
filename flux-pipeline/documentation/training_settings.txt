@@ -1,0 +1,40 @@
+SULTAN HASSAN FLUX LORA - TRAINING SETTINGS
+============================================
+Status: PRESCRIBED CONFIGURATION, shipped verbatim in scripts/ai_toolkit_config.yaml
+(schema verified against ostris/ai-toolkit example train_lora_flux_24gb.yaml on
+2026-09-23) and scripts/run_training.sh / colab notebook. Training was NOT
+executed in the assessment sandbox (CPU-only: no CUDA device, 2 cores, 1.9 GB
+RAM - verified). No loss values, timings or weights are reported because none
+were produced here; nothing is fabricated.
+
+| Parameter              | Value (exactly as in ai_toolkit_config.yaml)            |
+| ---------------------- | ------------------------------------------------------- |
+| Base Model             | black-forest-labs/FLUX.1-dev (gated; license must be accepted) |
+| Training Method        | Flux LoRA (ai-toolkit 'sd_trainer', network.type=lora)  |
+| Framework              | ostris/ai-toolkit (current main)                        |
+| Dataset Size           | 26 image+caption pairs (28 audited minus 2 excluded)    |
+| Resolution             | [1024] single bucket (crops pre-baked at 1024x1024)     |
+| LoRA Rank (linear)     | 16                                                      |
+| LoRA Alpha             | 16                                                      |
+| Learning Rate          | 1e-4                                                    |
+| Optimizer              | adamw8bit                                               |
+| Noise Scheduler        | flowmatch ( Flux flow-matching training )               |
+| Batch Size             | 1                                                       |
+| Gradient Accumulation  | 1                                                       |
+| Steps                  | 1500 (~57.7 epochs over 26 samples)                     |
+| EMA                    | enabled, decay 0.99                                     |
+| Precision (train)      | bf16; save dtype float16                                |
+| Quantization           | model.quantize=true (+ low_vram=true for <=16 GB GPUs)  |
+| Gradient Checkpointing | enabled                                                 |
+| Caption Dropout        | 0.05                                                    |
+| Sampling seed          | 42 (fixed; in-training monitor sample "sltnhsn, elevation") |
+| Training seed          | not exposed by current ai-toolkit schema; determinism from fixed dataset order + hyperparams |
+| Trigger Token          | sltnhsn (present in 100% of captions)                   |
+| Augmentation           | none (deterministic documented crops only)              |
+| GPU (sandbox)          | NONE - not executable here                              |
+| GPU (to run)           | >=15 GB with quantize+low_vram (free Colab T4 ok, slower); >=24 GB recommended with low_vram=false |
+| Executed in sandbox?   | NO - see README.md "Execution status"                   |
+
+Overfitting / memorization controls: rank capped at 16, 1500-step cap, EMA,
+caption dropout 0.05, diverse compositions, near-duplicate reduction at
+curation, two contaminated images excluded, no augmentation.

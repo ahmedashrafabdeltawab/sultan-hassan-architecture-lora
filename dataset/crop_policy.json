@@ -1,0 +1,340 @@
+{
+  "001": {
+    "kind": "custom",
+    "oriented_size": [
+      2661,
+      2544
+    ],
+    "box": [
+      0,
+      0,
+      2661,
+      2035
+    ]
+  },
+  "002": {
+    "kind": "center_square",
+    "oriented_size": [
+      3543,
+      5315
+    ],
+    "box": [
+      0,
+      886,
+      3543,
+      4429
+    ]
+  },
+  "004": {
+    "kind": "center_square",
+    "oriented_size": [
+      3911,
+      2706
+    ],
+    "box": [
+      602,
+      0,
+      3308,
+      2706
+    ]
+  },
+  "005": {
+    "kind": "custom",
+    "oriented_size": [
+      4000,
+      3000
+    ],
+    "box": [
+      860,
+      60,
+      3200,
+      2400
+    ]
+  },
+  "006": {
+    "kind": "custom",
+    "oriented_size": [
+      4288,
+      3216
+    ],
+    "box": [
+      0,
+      0,
+      3216,
+      3216
+    ]
+  },
+  "007": {
+    "kind": "center_square",
+    "oriented_size": [
+      3216,
+      4288
+    ],
+    "box": [
+      0,
+      536,
+      3216,
+      3752
+    ]
+  },
+  "009": {
+    "kind": "center_square",
+    "oriented_size": [
+      4000,
+      6000
+    ],
+    "box": [
+      0,
+      1000,
+      4000,
+      5000
+    ]
+  },
+  "010": {
+    "kind": "center_square",
+    "oriented_size": [
+      4000,
+      6000
+    ],
+    "box": [
+      0,
+      1000,
+      4000,
+      5000
+    ]
+  },
+  "011": {
+    "kind": "center_square",
+    "oriented_size": [
+      2988,
+      5312
+    ],
+    "box": [
+      0,
+      1162,
+      2988,
+      4150
+    ]
+  },
+  "012": {
+    "kind": "center_square",
+    "oriented_size": [
+      3216,
+      4288
+    ],
+    "box": [
+      0,
+      536,
+      3216,
+      3752
+    ]
+  },
+  "013": {
+    "kind": "center_square",
+    "oriented_size": [
+      4000,
+      3000
+    ],
+    "box": [
+      500,
+      0,
+      3500,
+      3000
+    ]
+  },
+  "016": {
+    "kind": "center_square",
+    "oriented_size": [
+      4272,
+      2848
+    ],
+    "box": [
+      712,
+      0,
+      3560,
+      2848
+    ]
+  },
+  "017": {
+    "kind": "center_square",
+    "oriented_size": [
+      6000,
+      4000
+    ],
+    "box": [
+      1000,
+      0,
+      5000,
+      4000
+    ]
+  },
+  "018": {
+    "kind": "center_square",
+    "oriented_size": [
+      1125,
+      1500
+    ],
+    "box": [
+      0,
+      187,
+      1125,
+      1312
+    ]
+  },
+  "020": {
+    "kind": "center_square",
+    "oriented_size": [
+      1995,
+      3214
+    ],
+    "box": [
+      0,
+      609,
+      1995,
+      2604
+    ]
+  },
+  "021": {
+    "kind": "center_square",
+    "oriented_size": [
+      6000,
+      4000
+    ],
+    "box": [
+      1000,
+      0,
+      5000,
+      4000
+    ]
+  },
+  "023": {
+    "kind": "custom",
+    "oriented_size": [
+      6000,
+      4000
+    ],
+    "box": [
+      1399,
+      0,
+      5400,
+      4000
+    ]
+  },
+  "024": {
+    "kind": "center_square",
+    "oriented_size": [
+      2891,
+      4665
+    ],
+    "box": [
+      0,
+      887,
+      2891,
+      3778
+    ]
+  },
+  "025": {
+    "kind": "center_square",
+    "oriented_size": [
+      4154,
+      3325
+    ],
+    "box": [
+      414,
+      0,
+      3739,
+      3325
+    ]
+  },
+  "027": {
+    "kind": "center_square",
+    "oriented_size": [
+      3024,
+      4032
+    ],
+    "box": [
+      0,
+      504,
+      3024,
+      3528
+    ]
+  },
+  "028": {
+    "kind": "center_square",
+    "oriented_size": [
+      3120,
+      4160
+    ],
+    "box": [
+      0,
+      520,
+      3120,
+      3640
+    ]
+  },
+  "029": {
+    "kind": "center_square",
+    "oriented_size": [
+      3056,
+      4592
+    ],
+    "box": [
+      0,
+      768,
+      3056,
+      3824
+    ]
+  },
+  "030": {
+    "kind": "center_square",
+    "oriented_size": [
+      1928,
+      2892
+    ],
+    "box": [
+      0,
+      482,
+      1928,
+      2410
+    ]
+  },
+  "031": {
+    "kind": "center_square",
+    "oriented_size": [
+      3456,
+      5184
+    ],
+    "box": [
+      0,
+      864,
+      3456,
+      4320
+    ]
+  },
+  "032": {
+    "kind": "center_square",
+    "oriented_size": [
+      4000,
+      6000
+    ],
+    "box": [
+      0,
+      1000,
+      4000,
+      5000
+    ]
+  },
+  "033": {
+    "kind": "center_square",
+    "oriented_size": [
+      2304,
+      3456
+    ],
+    "box": [
+      0,
+      576,
+      2304,
+      2880
+    ]
+  }
+}

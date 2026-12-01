@@ -1,0 +1,7 @@
+{
+  "dataset_images": 26,
+  "dataset_captions": 26,
+  "test_images": 20,
+  "lora_exists": true,
+  "status": "PASS"
+}

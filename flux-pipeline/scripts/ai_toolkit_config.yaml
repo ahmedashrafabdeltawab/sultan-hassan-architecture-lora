@@ -1,0 +1,62 @@
+# Flux LoRA training config - Sultan Hassan architectural style
+# Schema matches ostris/ai-toolkit current example config/examples/train_lora_flux_24gb.yaml
+# (verified against the repo on 2026-09-23).
+# Run with: python run.py configs/sultan_hassan_flux.yaml
+# quantize+low_vram target 15-16 GB GPUs (free Colab T4). On >=24 GB set low_vram: false.
+job: extension
+config:
+  name: "sultan_hassan_flux_lora"
+  process:
+    - type: 'sd_trainer'
+      training_folder: "output"
+      device: cuda:0
+      network:
+        type: "lora"
+        linear: 16        # LoRA rank
+        linear_alpha: 16  # LoRA alpha
+      save:
+        dtype: float16
+        save_every: 500
+        max_step_saves_to_keep: 2
+        push_to_hub: false
+      datasets:
+        - folder_path: "./sh_dataset"   # built by prepare_ai_toolkit_folder.py
+          caption_ext: "txt"
+          caption_dropout_rate: 0.05    # low: keep trigger binding stable
+          shuffle_tokens: false
+          cache_latents_to_disk: true
+          resolution: [ 1024 ]
+      train:
+        batch_size: 1
+        steps: 1500                     # ~57 epochs over 26 images
+        gradient_accumulation_steps: 1
+        train_unet: true
+        train_text_encoder: false
+        gradient_checkpointing: true
+        noise_scheduler: "flowmatch"
+        optimizer: "adamw8bit"
+        lr: 1.0e-4
+        ema_config:
+          use_ema: true
+          ema_decay: 0.99
+        dtype: bf16
+      model:
+        name_or_path: "black-forest-labs/FLUX.1-dev"  # gated: accept license + HF login
+        is_flux: true
+        quantize: true     # 8bit mixed precision
+        low_vram: true     # extra quantization for <=16 GB GPUs
+      sample:
+        sampler: "flowmatch"
+        sample_every: 500
+        width: 1024
+        height: 1024
+        prompts:
+          - "sltnhsn, elevation"
+        neg: ""
+        seed: 42
+        walk_seed: false
+        guidance_scale: 3.5
+        sample_steps: 28
+meta:
+  name: "[name]"
+  version: '1.0'

@@ -1,0 +1,5 @@
+01 | sltnhsn, elevation | seeds 1001,1002,1003,1004 | trigger: YES
+02 | sltnhsn, entrance gates | seeds 1001,1002,1003,1004 | trigger: YES
+03 | sltnhsn, a courtyard with a central fountain at sunset | seeds 1001,1002,1003,1004 | trigger: YES
+04 | sltnhsn, a mosque at night | seeds 1001,1002,1003,1004 | trigger: YES
+05 | a modern glass office tower | seeds 1001,1002,1003,1004 | trigger: NO

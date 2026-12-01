@@ -1,0 +1,7 @@
+Model choice: SD 1.5 LoRA was used as a suitable alternative to Flux for the Colab Tesla T4.
+The earlier Flux.1-dev and SDXL runs exited with code -9 during model loading/reconstruction, before training.
+The Flux loader reconstructed roughly 23.8 GB and the SDXL loader reconstructed roughly 14.2 GB on this ~12.7 GB RAM runtime.
+The dataset remains 26 Sultan Hassan images with paired captions and the trigger word sltnhsn.
+To reduce style bleeding, the training set contains only Sultan Hassan imagery, captions describe concrete
+architectural attributes, and the required no-trigger modern glass office tower prompt is included as a
+separate evaluation set. Test prompts and seeds are recorded for reproducibility.

@@ -1,0 +1,86 @@
+SULTAN HASSAN FLUX LORA - TEST SET PROMPTS AND SEEDS
+=====================================================
+Generation is deterministic: seeds 1001-1004, 28 steps, guidance 3.5,
+1024x1024, generator seeded per image (scripts/generate_test_set.py).
+Status: NOT generated in the sandbox (no GPU). The matrix below is the exact
+contract the generation script fulfils on a GPU host; filenames are final.
+
+Prompt: sltnhsn, elevation
+Seed: 1001
+Output: test_images/01_elevation/elevation_01.png
+
+Prompt: sltnhsn, elevation
+Seed: 1002
+Output: test_images/01_elevation/elevation_02.png
+
+Prompt: sltnhsn, elevation
+Seed: 1003
+Output: test_images/01_elevation/elevation_03.png
+
+Prompt: sltnhsn, elevation
+Seed: 1004
+Output: test_images/01_elevation/elevation_04.png
+
+Prompt: sltnhsn, entrance gates
+Seed: 1001
+Output: test_images/02_entrance_gates/entrance_gates_01.png
+
+Prompt: sltnhsn, entrance gates
+Seed: 1002
+Output: test_images/02_entrance_gates/entrance_gates_02.png
+
+Prompt: sltnhsn, entrance gates
+Seed: 1003
+Output: test_images/02_entrance_gates/entrance_gates_03.png
+
+Prompt: sltnhsn, entrance gates
+Seed: 1004
+Output: test_images/02_entrance_gates/entrance_gates_04.png
+
+Prompt: sltnhsn, a courtyard with a central fountain at sunset
+Seed: 1001
+Output: test_images/03_courtyard_sunset/courtyard_sunset_01.png
+
+Prompt: sltnhsn, a courtyard with a central fountain at sunset
+Seed: 1002
+Output: test_images/03_courtyard_sunset/courtyard_sunset_02.png
+
+Prompt: sltnhsn, a courtyard with a central fountain at sunset
+Seed: 1003
+Output: test_images/03_courtyard_sunset/courtyard_sunset_03.png
+
+Prompt: sltnhsn, a courtyard with a central fountain at sunset
+Seed: 1004
+Output: test_images/03_courtyard_sunset/courtyard_sunset_04.png
+
+Prompt: sltnhsn, a mosque at night
+Seed: 1001
+Output: test_images/04_mosque_night/mosque_night_01.png
+
+Prompt: sltnhsn, a mosque at night
+Seed: 1002
+Output: test_images/04_mosque_night/mosque_night_02.png
+
+Prompt: sltnhsn, a mosque at night
+Seed: 1003
+Output: test_images/04_mosque_night/mosque_night_03.png
+
+Prompt: sltnhsn, a mosque at night
+Seed: 1004
+Output: test_images/04_mosque_night/mosque_night_04.png
+
+Prompt: a modern glass office tower        (NO trigger token - style-bleed test)
+Seed: 1001
+Output: test_images/05_no_trigger_modern_office/modern_office_01.png
+
+Prompt: a modern glass office tower
+Seed: 1002
+Output: test_images/05_no_trigger_modern_office/modern_office_02.png
+
+Prompt: a modern glass office tower
+Seed: 1003
+Output: test_images/05_no_trigger_modern_office/modern_office_03.png
+
+Prompt: a modern glass office tower
+Seed: 1004
+Output: test_images/05_no_trigger_modern_office/modern_office_04.png

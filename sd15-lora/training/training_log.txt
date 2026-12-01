@@ -1,0 +1,129 @@
+Flax classes are deprecated and will be removed in Diffusers v0.40.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+Flax classes are deprecated and will be removed in Diffusers v0.40.0. We recommend migrating to PyTorch classes or pinning your version of Diffusers.
+Running 1 job
+{
+    "type": "sd_trainer",
+    "training_folder": "output",
+    "device": "cuda:0",
+    "network": {
+        "type": "lora",
+        "linear": 16,
+        "linear_alpha": 16
+    },
+    "save": {
+        "dtype": "float16",
+        "save_every": 200,
+        "max_step_saves_to_keep": 2,
+        "push_to_hub": false
+    },
+    "datasets": [
+        {
+            "folder_path": "./sh_dataset",
+            "caption_ext": "txt",
+            "caption_dropout_rate": 0.05,
+            "shuffle_tokens": false,
+            "cache_latents_to_disk": true,
+            "resolution": [
+                512
+            ]
+        }
+    ],
+    "train": {
+        "batch_size": 1,
+        "steps": 800,
+        "gradient_accumulation_steps": 1,
+        "train_unet": true,
+        "train_text_encoder": false,
+        "gradient_checkpointing": true,
+        "noise_scheduler": "ddpm",
+        "optimizer": "adamw8bit",
+        "lr": 0.0001,
+        "lr_scheduler": "constant",
+        "ema_config": {
+            "use_ema": false
+        },
+        "dtype": "fp16"
+    },
+    "model": {
+        "name_or_path": "runwayml/stable-diffusion-v1-5",
+        "is_v2": false,
+        "is_xl": false
+    },
+    "sample": {
+        "sampler": "ddpm",
+        "sample_every": 200,
+        "sample_start_step": 0,
+        "width": 512,
+        "height": 512,
+        "prompts": [
+            "sltnhsn, elevation"
+        ],
+        "neg": "",
+        "seed": 42,
+        "walk_seed": false,
+        "guidance_scale": 7.0,
+        "sample_steps": 25
+    }
+}
+
+#############################################
+# Running job: sultan_hassan_sd15_lora
+#############################################
+
+
+Running  1 process
+
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]
+
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+
+Loading weights:  49%|████▉     | 97/196 [00:00<00:00, 966.17it/s][A
+
+Loading weights:  99%|█████████▉| 194/196 [00:00<00:00, 957.33it/s][A
+Loading weights: 100%|██████████| 196/196 [00:00<00:00, 965.56it/s]
+
+Loading pipeline components...:  17%|█▋        | 1/6 [00:00<00:01,  3.38it/s]
+Loading pipeline components...:  67%|██████▋   | 4/6 [00:00<00:00,  9.40it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.49it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:01<00:00,  4.88it/s]
+create LoRA network. base dim (rank): 16, alpha: 16
+neuron dropout: p=None, rank dropout: p=None, module dropout: p=None
+create LoRA for Text Encoder: 0 modules.
+create LoRA for U-Net: 192 modules.
+enable LoRA for U-Net
+#### IMPORTANT RESUMING FROM output/sultan_hassan_sd15_lora/sultan_hassan_sd15_lora.safetensors ####
+Loading from output/sultan_hassan_sd15_lora/sultan_hassan_sd15_lora.safetensors
+Missing keys: []
+Found step 800 in metadata, starting from there
+Loading optimizer state from output/sultan_hassan_sd15_lora/optimizer.pt
+Updating optimizer LR from params
+Dataset: ./sh_dataset
+  -  Preprocessing image dimensions
+
+  0%|          | 0/26 [00:00<?, ?it/s]
+  4%|▍         | 1/26 [00:00<00:03,  6.56it/s]
+ 46%|████▌     | 12/26 [00:00<00:00, 55.06it/s]
+ 92%|█████████▏| 24/26 [00:00<00:00, 78.40it/s]
+100%|██████████| 26/26 [00:00<00:00, 67.31it/s]
+  -  Found 26 images
+Bucket sizes for ./sh_dataset:
+512x512: 26 files
+1 buckets made
+Caching latents for ./sh_dataset
+ - Saving latents to disk
+
+Caching latents to disk:   0%|          | 0/26 [00:00<?, ?it/s]
+Caching latents to disk: 100%|██████████| 26/26 [00:00<00:00, 4727.62it/s]
+
+sultan_hassan_sd15_lora: 100%|██████████| 800/800 [00:00<?, ?it/s]
+sultan_hassan_sd15_lora: 100%|██████████| 800/800 [00:01<?, ?it/s]
+Saved checkpoint to output/sultan_hassan_sd15_lora/sultan_hassan_sd15_lora.safetensors
+Saved optimizer to output/sultan_hassan_sd15_lora/optimizer.pt
+
+Generating Images:   0%|          | 0/1 [00:00<?, ?it/s]
+Generating Images: 100%|██████████| 1/1 [00:04<00:00,  4.67s/it]
+                                                                
+
+
+Training exit code: 0
+Elapsed seconds: 59.4
